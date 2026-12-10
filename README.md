@@ -2,8 +2,8 @@
 
 Website profil dan katalog statis untuk **Kopi Nusa**, UMKM kopi asal Pekalongan. Dibuat menggunakan HTML, CSS, JavaScript, dan Bootstrap 5.3.8.
 
-- **Repo:** https://github.com/rofiihsan99/kopi-nusa
-- **Demo / Live:** https://rofiihsan99.github.io/kopi-nusa/
+- **Repo:** https://github.com/rofiihsan99/website-umkm/
+- **Demo / Live:** https://rofiihsan99.github.io/website-umkm/
 
 ## Fitur
 
